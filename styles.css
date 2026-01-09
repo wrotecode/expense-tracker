@@ -1,0 +1,138 @@
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+*{
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#5a0909,#031838);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.container{
+    background:#eabc97;
+    padding: 20px;
+    width:350px;
+    border-radius:16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h1{
+    font-size:26px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom: 10px;
+}
+
+h2{
+    font-size:14px;
+    color:#000000;
+    text-align:center;
+}
+h3{
+    text-align:center;
+    margin:16px 0 8px;
+}
+
+.balance h3{
+    font-size: 28px;
+    font-weight: 700;
+    color:#031838;
+}
+.income-expense{
+  display: flex;
+  justify-content: space-between;
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.income-expense div{
+    width:50%;
+    text-align: center;
+}
+.money{
+    font-size:18px;
+    font-weight: 600;
+}
+
+.money.plus{
+    color:#16a34a;
+}
+.money.minus{
+    color:red;
+}
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #95969a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #39393b;
+}
+
+/* Transaction List */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  background: #f9fafb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.list li.plus {
+  border-left: 5px solid #16a34a;
+}
+
+.list li.minus {
+  border-left: 5px solid #dc2626;
+}
+
+/* Delete Button */
+.list li button {
+  background: transparent;
+  color: #6b7280;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.list li button:hover {
+  color: #ef4444;
+}
